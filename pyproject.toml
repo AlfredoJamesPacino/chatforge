@@ -32,9 +32,9 @@ dev = ["pytest>=7.0", "pytest-cov>=4.0", "ruff>=0.1"]
 chatforge = "chatforge.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/yourusername/chatforge"
-Repository = "https://github.com/yourusername/chatforge"
-Issues = "https://github.com/yourusername/chatforge/issues"
+Homepage = "https://github.com/AlfredoJamesPacino/chatforge"
+Repository = "https://github.com/AlfredoJamesPacino/chatforge"
+Issues = "https://github.com/AlfredoJamesPacino/chatforge/issues"
 
 [tool.setuptools.packages.find]
 include = ["chatforge*"]

@@ -94,7 +94,7 @@ Layers are decoupled: the HTTP API, CLI, and direct Python usage all funnel thro
 ## Quick Start
 
 ```bash
-git clone https://github.com/yourusername/chatforge.git
+git clone https://github.com/AlfredoJamesPacino/chatforge.git
 cd chatforge
 
 # No install needed for the core/demo — just Python 3.9+
